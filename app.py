@@ -2,12 +2,12 @@ import os
 
 from flask import Flask, abort, render_template, send_from_directory
 
-BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+BASE_DIR = os.path.abspath(os.path.dirname(__file__))
 app = Flask(
     __name__,
     root_path=BASE_DIR,
-    template_folder=os.path.join(BASE_DIR, "template"),
-    static_folder=os.path.join(BASE_DIR, "Static"),
+    template_folder=os.path.join(BASE_DIR, "templates"),
+    static_folder=os.path.join(BASE_DIR, "static"),
     static_url_path="/assets",
 )
 
